@@ -1,0 +1,1 @@
+<img src="https://github.com/333brain333/turtlebot/blob/main/pics/footer.png" width="400" alt="Robot front view" />

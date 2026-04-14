@@ -1,7 +1,7 @@
 Этот проект посвящён разработке 2х колёсного робота по типу turtlebot с док-станцией в рамках курса [ROS2 — Введение в робототехнику](https://stepik.org/course/221157/promo#toc)  
 |**Общий вид**|**Внутри робота**|**Вид снизу**|
 |------------------------------------------|-----------------------------|-----------------------------|
-|<img src="https://github.com/333brain333/turtlebot/blob/main/pics/front_scheme.png" width="400" alt="Robot front view" />|<img src="https://github.com/333brain333/turtlebot/blob/main/pics/inside_scheme.png" width="400" alt="Robot front view" />|<img src="https://github.com/333brain333/turtlebot/blob/main/pics/bot_scheme.png" width="400" alt="Robot front view" />|
+|<a href="https://raw.githubusercontent.com/333brain333/turtlebot/refs/heads/main/pics/front_scheme.png"><img src="https://github.com/333brain333/turtlebot/blob/main/pics/front_scheme.png" width="400" alt="Robot front view" /></a>|<a href="https://raw.githubusercontent.com/333brain333/turtlebot/refs/heads/main/pics/inside_scheme.png"><img src="https://github.com/333brain333/turtlebot/blob/main/pics/inside_scheme.png" width="400" alt="Robot front view" /></a>|<a href="https://raw.githubusercontent.com/333brain333/turtlebot/refs/heads/main/pics/bot_scheme.png"><img src="https://github.com/333brain333/turtlebot/blob/main/pics/bot_scheme.png" width="400" alt="Robot front view" /></a>|
   
 ### Общие характеристики
 | Размеры робота без докстанции, мм, ШхДхВ | 250х250х86.5                |

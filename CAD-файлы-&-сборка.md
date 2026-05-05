@@ -35,6 +35,7 @@
 14. Я не смог отобразить момент сборки корпусов под каждое устройство - ESP32, Jetson, и т.д., но если открыть сборку SolidWorks, то всё будет понятно  
 15. USB hub, USB аудиокарту с усилителем, адаптер от лидара я расположил под ESP32  
 16. Приклей WIFI и Bluetooth антенну, подключи к Jetson  
+17. Распечатай этикетки из [файла](https://github.com/333brain333/turtlebot/blob/main/docs/lables.pdf), вырежь, приклей к компонентам  
 18. В итоге, полностью собранный робот без крышек и докстанции выглядит так  
 <a href="https://raw.githubusercontent.com/333brain333/turtlebot/refs/heads/main/pics/v2_case/assembly/full_ass_no_lids.png"><img src="https://raw.githubusercontent.com/333brain333/turtlebot/refs/heads/main/pics/v2_case/assembly/full_ass_no_lids.png" width="200" alt="Robot front view" /></a>
 19. В сборе с магнитными крышками и док-станцией  

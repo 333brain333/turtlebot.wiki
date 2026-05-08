@@ -3,18 +3,23 @@
 |------------------------------------------|-----------------------------|-----------------------------|
 |<a href="https://raw.githubusercontent.com/333brain333/turtlebot/refs/heads/main/pics/v2_case/front_scheme.png"><img src="https://github.com/333brain333/turtlebot/blob/main/pics/v2_case/front_scheme.png" width="400" alt="Robot front view" /></a>|<a href="https://raw.githubusercontent.com/333brain333/turtlebot/refs/heads/main/pics/v2_case/inside_scheme.png"><img src="https://github.com/333brain333/turtlebot/blob/main/pics/v2_case/inside_scheme.png" width="400" alt="Robot front view" /></a>|<a href="https://raw.githubusercontent.com/333brain333/turtlebot/refs/heads/main/pics/v2_case/bot_scheme.png"><img src="https://github.com/333brain333/turtlebot/blob/main/pics/v2_case/bot_scheme.png" width="400" alt="Robot front view" /></a>|
   
-### Общие характеристики
-| Размеры робота без докстанции, мм, ШхДхВ | 250х250х86.5                |
+|Характеристики||
 |------------------------------------------|-----------------------------|
+|**Массогабаритные**||
+| Размеры робота без докстанции, мм, ШхДхВ | 250х250х86.5                |
+|Вес, кг|2.5|
+| Степень защищённости                     | IP00                        |
+|**Питание**||
+| Зарядка                                  | от докстанции, 16.8В        |
+| Ёмкость аккумулятора, А*ч                | 5000-9000                   |
+|Потребление на стоянке с полностью заряженной батареей, Вт|~9|
+| Время работы от аккумулятора 7А*ч в режиме ожидания, ч           | ~7                          |
+|**Функции**||
 | Встроенный динамик                       | есть                        |
 | Встроенная подсветка                     | есть                        |
 | Встроенная вентиляция                    | есть                        |
 | Встроенный микрофон                      | есть                        |
 | Сенсоры                                  | лидар LD19, камера Logitech |
-| Зарядка                                  | от докстанции, 16.8В        |
-| Ёмкость аккумулятора, А*ч                | 5000-9000                   |
-| Степень защищённости                     | IP00                        |
-| Время работы от аккумулятора в режиме ожидания, ч           | ~7                          |
 ### Краткая инструкция, чтобы начать  
  - для начала, предлагаю ознакомиться с общей [схемой подключения](https://github.com/333brain333/turtlebot/wiki/%D0%A1%D1%85%D0%B5%D0%BC%D1%8B-%D0%BF%D0%BE%D0%B4%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-&-%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%BD%D0%B5%D0%BD%D1%82%D0%BE%D0%B2);
 - затем закупить компоненты в соответсвии с [перечнем компонентов](https://github.com/333brain333/turtlebot/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA-%D0%BF%D0%BE%D0%BA%D1%83%D0%BF%D0%BE%D0%BA-(BOM));

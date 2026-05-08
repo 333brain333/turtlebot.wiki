@@ -4,10 +4,10 @@
 
 1. Установи [VSCode](https://code.visualstudio.com/download)
 2. Установи плагин [PlatformIO](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide) в VSCODE
-3. Склонируй/скачай архив с [репозиторием](https://github.com/333brain333/turtlebot#), к прмеру, в C:\Users\ВашПользователь\Documents\turtlebot\
+3. Склонируй/скачай архив с [репозиторием](https://github.com/333brain333/turtlebot#), к прмеру, в C:\Users\ТвойПользователь\Documents\turtlebot\
 4. Открой PlatformIO, в нём выбери - **pick a folder**  
 ![alt](https://raw.githubusercontent.com/333brain333/turtlebot/refs/heads/main/pics/instructions/pic_a_folder.png)
-выбрать в окне папку C:\Users\ВашПользователь\Documents\turtlebot\src\esp32  
+выбрать в окне папку C:\Users\ТвойПользователь\Documents\turtlebot\src\esp32  
 5. В Explorer VSCode открой файл turtlebot/src/esp32/src/main.cpp
 6\*. Измерь расстояние между центрами колёс, если оно отличается от того, что в репозитории  
 <a href="https://raw.githubusercontent.com/333brain333/turtlebot/refs/heads/main/pics/instructions/wheel_base.png"><img src="https://raw.githubusercontent.com/333brain333/turtlebot/refs/heads/main/pics/instructions/wheel_base.png" width="400" alt="Robot front view" /></a>  
